@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ひらがなクイズ</title>
+    <style>
+      body {
+        writing-mode: vertical-rl;
+        font-family: '游ゴシック', 'Yu Gothic', sans-serif;
+        background-color: #f0f8ff;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+      }
+
+      #root {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .character {
+        font-size: 80px;
+        font-weight: bold;
+        color: #ff4500;
+        margin-left: 20px;
+      }
+
+      .question {
+        font-size: 20px;
+        margin-right: 20px;
+        max-width: 200px;
+      }
+
+      .card {
+        border: 2px solid #333;
+        padding: 20px;
+        border-radius: 15px;
+        background: #fffacd;
+        box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/main.jsx"></script>
+  </body>
+</html>
